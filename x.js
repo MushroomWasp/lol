@@ -1,0 +1,2 @@
+alert()
+<script>alert()</script>
